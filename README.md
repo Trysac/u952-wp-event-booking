@@ -9,7 +9,8 @@ Small venues sell seats through WordPress plugins that read the remaining capaci
 ## Installation
 
 ```bash
-composer require trysac/u952-wp-event-booking
+composer config repositories.u952-wp-event-booking vcs https://github.com/Trysac/u952-wp-event-booking
+composer require trysac/u952-wp-event-booking:dev-main
 ```
 
 ## Usage
